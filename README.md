@@ -88,6 +88,32 @@ DESIRED ≠ ADMITTED ≠ EXECUTING ≠ OBSERVED ≠ VERIFIED
 
 ---
 
+## Green commit map
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/2f9e44/CodesbyFebin" alt="Green GitHub contribution calendar for CodesbyFebin, showing daily contribution activity across the year" width="100%" />
+</p>
+
+A year-at-a-glance view of activity on GitHub. Each square represents one day; darker green means more recorded contributions on that day. The map updates from GitHub activity, so it gives a living snapshot rather than a manually maintained list.
+
+### How to read the map
+
+| Visual signal | Meaning |
+|---|---|
+| Empty / very light square | No or very few contributions recorded that day |
+| Light green | A small amount of activity |
+| Medium green | More activity than the lighter levels |
+| Dark green | One of the higher-activity days in the displayed range |
+| Week columns | Each column represents a week; days run vertically |
+
+**What can count:** GitHub's contribution calendar can include eligible commits, pull requests, issues and pull-request reviews. It is therefore a contribution map, not a pure commit counter. Activity is subject to GitHub's contribution rules and attribution (for example, commits generally need to be associated with the account).
+
+**Visibility note:** private-repository contributions appear only when the account's contribution-visibility setting allows them to be shown. The map does not expose private repository names or code. A quiet day is not necessarily a day without engineering work; work outside GitHub and activity that does not meet GitHub's contribution criteria will not appear.
+
+**Explore:** [Full GitHub contribution activity](https://github.com/CodesbyFebin) · [Contribution graph documentation](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/managing-contribution-settings-on-your-profile/viewing-contributions-on-your-profile)
+
+---
+
 ## GitHub at a glance
 
 <p align="center">
