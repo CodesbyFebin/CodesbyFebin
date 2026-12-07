@@ -96,6 +96,18 @@ DESIRED ≠ ADMITTED ≠ EXECUTING ≠ OBSERVED ≠ VERIFIED
 
 A year-at-a-glance view of activity on GitHub. Each square represents one day; darker green means more recorded contributions on that day. The map updates from GitHub activity, so it gives a living snapshot rather than a manually maintained list.
 
+### Animated contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodesbyFebin/CodesbyFebin/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodesbyFebin/CodesbyFebin/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake traversing CodesbyFebin's GitHub contribution grid" src="https://raw.githubusercontent.com/CodesbyFebin/CodesbyFebin/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+The animation is generated from the **CodesbyFebin** contribution calendar by GitHub Actions. A scheduled workflow refreshes it daily, and pushes to the profile repository or a manual workflow run can also trigger a refresh. The generated light and dark SVG files are published to the repository's `output` branch; the README selects the matching version based on the viewer's color scheme.
+
+**First-run note:** the image may not appear immediately after setup. Open the repository's **Actions → Generate contribution snake** workflow and run it once with **Run workflow** if the scheduled run has not completed yet. The first successful run creates the `output` branch and publishes the SVGs.
+
 ### How to read the map
 
 | Visual signal | Meaning |
