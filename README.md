@@ -48,7 +48,7 @@ I work on AI infrastructure, verifiable computation, agent runtimes and self-hos
 ### Other work
 
 - [XFree](https://www.xfree.in) — live browser-based developer, SEO and AI micro-tools. The repository documents which tools are working, informational or still gaps.
-- [Open Source AI](https://github.com/CodesbyFebin/Open-Source-Ai) — evidence-backed catalogue of AI agent and LLM infrastructure, with category guides, recipes and periodic freshness reviews.
+- [Open Source AI](https://github.com/CodesbyFebin/Open-Source-Ai-Full-Stack) — evidence-backed catalogue of AI agent and LLM infrastructure, with category guides, recipes and periodic freshness reviews.
 - [Trading Crew](https://github.com/CodesbyFebin/Trading-Crew-app) — deterministic research and paper-trading harness with fail-closed risk controls. Public market data is read-only; production order execution is not qualified and no profitability is claimed.
 - [The Omnipotent G.O.D Machine](https://github.com/CodesbyFebin/The-Omnipotent-G.O.D-Machine-) — open agentic development OS under initial construction. Architecture and roadmap are not production capability claims.
 
