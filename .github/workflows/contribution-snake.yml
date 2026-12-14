@@ -26,6 +26,8 @@ jobs:
     steps:
       - name: Generate light and dark contribution snakes
         uses: Platane/snk@v3.0.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           github_user_name: CodesbyFebin
           outputs: |
