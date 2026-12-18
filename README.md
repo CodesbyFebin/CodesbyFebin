@@ -1,9 +1,6 @@
 <!-- CodesbyFebin | Profile v3 | Evidence-first engineering. Generated metrics are labeled with their source. -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-v3/hero-dark.svg">
-    <img src="profile-v3/hero-light.svg" alt="Febin Francis — AI infrastructure, sovereign systems, verifiable compute. Proof over promises." width="100%">
-  </picture>
+  <img src="profile-v3/CodesbyFebin-Hero-Banner.svg" alt="Febin Francis — AI, ML, data and systems engineering. Building sovereign systems for a verifiable future." width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Febin Francis.</h1>
