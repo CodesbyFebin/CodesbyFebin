@@ -139,6 +139,65 @@ Research dashboard with deterministic risk controls, backtesting, replay and rea
 
 ## Technology stack
 
+<!-- TECH-BADGES:START -->
+
+**AI · ML · Data**
+
+<p>
+  <img src="profile-v3/badges/ai-agents.svg" alt="AI Agents" height="30">
+  <img src="profile-v3/badges/mcp.svg" alt="MCP" height="30">
+  <img src="profile-v3/badges/local-llms.svg" alt="Local LLMs" height="30">
+  <img src="profile-v3/badges/ollama.svg" alt="Ollama" height="30">
+  <img src="profile-v3/badges/gemini.svg" alt="Gemini" height="30">
+  <img src="profile-v3/badges/context-engineering.svg" alt="Context Engineering" height="30">
+</p>
+
+**Programming languages**
+
+<p>
+  <img src="profile-v3/badges/rust.svg" alt="Rust" height="30">
+  <img src="profile-v3/badges/go.svg" alt="Go" height="30">
+  <img src="profile-v3/badges/python.svg" alt="Python" height="30">
+  <img src="profile-v3/badges/typescript.svg" alt="TypeScript" height="30">
+  <img src="profile-v3/badges/javascript.svg" alt="JavaScript" height="30">
+  <img src="profile-v3/badges/kotlin.svg" alt="Kotlin" height="30">
+</p>
+
+**Runtime · Web · Data**
+
+<p>
+  <img src="profile-v3/badges/webassembly.svg" alt="WebAssembly" height="30">
+  <img src="profile-v3/badges/react.svg" alt="React" height="30">
+  <img src="profile-v3/badges/node-js.svg" alt="Node.js" height="30">
+  <img src="profile-v3/badges/fastapi.svg" alt="FastAPI" height="30">
+  <img src="profile-v3/badges/postgresql.svg" alt="PostgreSQL" height="30">
+  <img src="profile-v3/badges/sqlite.svg" alt="SQLite" height="30">
+</p>
+
+**Infrastructure · DevOps**
+
+<p>
+  <img src="profile-v3/badges/linux.svg" alt="Linux" height="30">
+  <img src="profile-v3/badges/docker.svg" alt="Docker" height="30">
+  <img src="profile-v3/badges/kubernetes.svg" alt="Kubernetes" height="30">
+  <img src="profile-v3/badges/traefik.svg" alt="Traefik" height="30">
+  <img src="profile-v3/badges/wireguard.svg" alt="WireGuard" height="30">
+  <img src="profile-v3/badges/github-actions.svg" alt="GitHub Actions" height="30">
+</p>
+
+**Verification · Security**
+
+<p>
+  <img src="profile-v3/badges/stark.svg" alt="STARK" height="30">
+  <img src="profile-v3/badges/air.svg" alt="AIR" height="30">
+  <img src="profile-v3/badges/winterfell.svg" alt="Winterfell" height="30">
+  <img src="profile-v3/badges/ed25519.svg" alt="Ed25519" height="30">
+  <img src="profile-v3/badges/blake3.svg" alt="BLAKE3" height="30">
+  <img src="profile-v3/badges/codeql.svg" alt="CodeQL" height="30">
+</p>
+
+<!-- TECH-BADGES:END -->
+
 | Systems | Runtime & web | Infrastructure |
 |---|---|---|
 | Rust · Go · Python · Bash | TypeScript · JavaScript · React · Node.js · WASM | Linux · Docker · Kubernetes · PostgreSQL · Git |
