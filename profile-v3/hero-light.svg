@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Febin Francis · CodesbyFebin</title><desc id="desc">Systems engineering, AI infrastructure, sovereign systems and verifiable compute. Proof over promises.</desc>
+<defs><clipPath id="clip"><rect x="1" y="1" width="998" height="328" rx="20"/></clipPath><linearGradient id="wash"><stop stop-color="#f4fafb"/><stop offset="1" stop-color="#dce9ec"/></linearGradient></defs>
+<style>@media (prefers-reduced-motion: reduce){.pulse{display:none}} </style>
+<g clip-path="url(#clip)"><rect width="1000" height="330" fill="url(#wash)"/><path d="M0 0V330" stroke="#dce9ec" opacity=".36"/><path d="M40 0V330" stroke="#dce9ec" opacity=".36"/><path d="M80 0V330" stroke="#dce9ec" opacity=".36"/><path d="M120 0V330" stroke="#dce9ec" opacity=".36"/><path d="M160 0V330" stroke="#dce9ec" opacity=".36"/><path d="M200 0V330" stroke="#dce9ec" opacity=".36"/><path d="M240 0V330" stroke="#dce9ec" opacity=".36"/><path d="M280 0V330" stroke="#dce9ec" opacity=".36"/><path d="M320 0V330" stroke="#dce9ec" opacity=".36"/><path d="M360 0V330" stroke="#dce9ec" opacity=".36"/><path d="M400 0V330" stroke="#dce9ec" opacity=".36"/><path d="M440 0V330" stroke="#dce9ec" opacity=".36"/><path d="M480 0V330" stroke="#dce9ec" opacity=".36"/><path d="M520 0V330" stroke="#dce9ec" opacity=".36"/><path d="M560 0V330" stroke="#dce9ec" opacity=".36"/><path d="M600 0V330" stroke="#dce9ec" opacity=".36"/><path d="M640 0V330" stroke="#dce9ec" opacity=".36"/><path d="M680 0V330" stroke="#dce9ec" opacity=".36"/><path d="M720 0V330" stroke="#dce9ec" opacity=".36"/><path d="M760 0V330" stroke="#dce9ec" opacity=".36"/><path d="M800 0V330" stroke="#dce9ec" opacity=".36"/><path d="M840 0V330" stroke="#dce9ec" opacity=".36"/><path d="M880 0V330" stroke="#dce9ec" opacity=".36"/><path d="M920 0V330" stroke="#dce9ec" opacity=".36"/><path d="M960 0V330" stroke="#dce9ec" opacity=".36"/><path d="M0 0H1000" stroke="#dce9ec" opacity=".36"/><path d="M0 40H1000" stroke="#dce9ec" opacity=".36"/><path d="M0 80H1000" stroke="#dce9ec" opacity=".36"/><path d="M0 120H1000" stroke="#dce9ec" opacity=".36"/><path d="M0 160H1000" stroke="#dce9ec" opacity=".36"/><path d="M0 200H1000" stroke="#dce9ec" opacity=".36"/><path d="M0 240H1000" stroke="#dce9ec" opacity=".36"/><path d="M0 280H1000" stroke="#dce9ec" opacity=".36"/><path d="M0 320H1000" stroke="#dce9ec" opacity=".36"/>
+<g fill="none" stroke="#087e75" stroke-width="2" opacity=".6"><path d="M690 82H785V126H865V190H945"/><path d="M645 240H742V205H820V255H940"/><path d="M790 35V82M865 190V265"/></g>
+<g fill="#087e75"><circle cx="785" cy="82" r="4"/><circle cx="865" cy="190" r="5"/><circle cx="742" cy="205" r="4"/><circle cx="820" cy="255" r="5"/></g>
+<circle class="pulse" r="6" fill="#087e75"><animateMotion dur="6s" repeatCount="indefinite" path="M690 82H785V126H865V190H945"/></circle>
+<circle class="pulse" r="5" fill="#087e75"><animateMotion dur="8s" repeatCount="indefinite" path="M645 240H742V205H820V255H940"/></circle>
+<g font-family="Arial,Helvetica,sans-serif"><text x="55" y="62" fill="#087e75" font-size="16" font-weight="700">CODESBYFEBIN  /  OPEN SOURCE ENGINEERING</text>
+<text x="51" y="139" fill="#102c3b" font-size="61" font-weight="700">FEBIN FRANCIS</text>
+<text x="55" y="183" fill="#465d6a" font-size="21" font-weight="400">AI infrastructure · Sovereign systems · Verifiable compute</text>
+<path d="M55 215H570" stroke="#087e75" stroke-width="2"/>
+<text x="55" y="253" fill="#087e75" font-size="28" font-weight="700">PROOF &gt; PROMISES</text>
+<text x="55" y="284" fill="#465d6a" font-size="15" font-weight="700">BUILD · MEASURE · VERIFY · IMPROVE</text></g>
+<g transform="translate(840 75)" fill="none" stroke="#087e75" opacity=".9">
+<path d="M0 40 L45 14 L90 40 L90 92 L45 118 L0 92Z" stroke-width="2"/>
+<path d="M0 40L45 66L90 40M45 66V118" stroke-width="2"/>
+<path d="M12 48L45 28L78 48L45 87Z" opacity=".5"/>
+</g></g><rect x="1" y="1" width="998" height="328" rx="20" fill="none" stroke="#dce9ec"/></svg>
