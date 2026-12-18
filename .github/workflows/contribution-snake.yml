@@ -23,7 +23,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Run profile regression checks
+        run: python3 -m unittest discover -s profile-v3 -p 'test_*.py' -v
       - name: Refresh actual GitHub metrics and skyline
         id: metrics
         env:
@@ -42,8 +44,8 @@ jobs:
         with:
           github_user_name: CodesbyFebin
           outputs: |
-            dist/snake-light.svg
-            dist/snake-dark.svg?palette=github-dark
+            profile-v3/.snake-output/snake-light.svg
+            profile-v3/.snake-output/snake-dark.svg?palette=github-dark
       - name: Generate Pac-Man from actual contribution calendar
         id: pacman
         if: success() || failure()
@@ -66,7 +68,7 @@ jobs:
                   continue
               for theme in ("light","dark"):
                   suffix="-dark" if theme=="dark" else ("-light" if stem=="snake" else "")
-                  src=pathlib.Path("dist") / (source+suffix+".svg")
+                  src=pathlib.Path("profile-v3/.snake-output" if stem=="snake" else "dist") / (source+suffix+".svg")
                   root=ET.parse(src).getroot()
                   if root.tag != "{http://www.w3.org/2000/svg}svg":
                       raise ValueError("Invalid SVG: "+str(src))
