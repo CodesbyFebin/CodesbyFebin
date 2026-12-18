@@ -17,6 +17,11 @@
   <a href="https://orcid.org/0009-0002-8123-1531">ORCID</a>
 </p>
 
+<p align="center">
+  <strong><a href="https://github.com/CodesbyFebin/CodesbyFebin/raw/refs/heads/main/profile-v3/Febin-Francis-CV.pdf">Download my CV (PDF)</a></strong> ·
+  <a href="https://github.com/CodesbyFebin/CodesbyFebin/blob/main/profile-v3/Febin-Francis-CV.pdf">View CV</a>
+</p>
+
 <p align="center"><code>AI Agents</code> · <code>MCP</code> · <code>Local LLMs</code> · <code>WASM</code> · <code>Zero Knowledge</code> · <code>Distributed Systems</code></p>
 
 ## Featured systems
