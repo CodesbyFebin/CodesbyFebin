@@ -243,7 +243,7 @@ Research dashboard with deterministic risk controls, backtesting, replay and rea
 <!-- DEV:START -->
 No published articles returned by DEV at the last refresh.
 
-<sub>Source: DEV API · updated 2026-12-18 UTC.</sub>
+<sub>Source: DEV API · updated 2026-12-19 UTC.</sub>
 <!-- DEV:END -->
 
 **Research identity:** [ORCID 0009-0002-8123-1531](https://orcid.org/0009-0002-8123-1531)
